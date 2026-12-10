@@ -1,0 +1,32 @@
+{
+  "compilerOptions": {
+    "skipDefaultLibCheck": true,
+    "skipLibCheck": true,
+    "preserveConstEnums": false,
+    "target": "esnext",
+    "removeComments": false,
+    "module": "nodenext",
+    "moduleResolution": "nodenext",
+    "noEmit": true,
+    "allowJs": true,
+    "declaration": false,
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+    "strict": true,
+    "noFallthroughCasesInSwitch": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "moduleDetection": "force",
+    "rootDir": "${configDir}",
+    "paths": {
+      "*": [
+        "${configDir}/*"
+      ]
+    },
+    "types": ["node"]
+  },
+  "include": [
+    "${configDir}/**/*.mjs",
+  ],
+  "exclude": []
+}

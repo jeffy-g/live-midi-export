@@ -1,0 +1,93 @@
+{
+  "name": "@jeffy-g/live-midi-export",
+  "version": "2.1.0",
+  "description": "CLI tool to extract MIDI and tempo automation data from Ableton Live .als files",
+  "publishConfig": {
+    "access": "public"
+  },
+  "sideEffects": false,
+  "type": "module",
+  "bin": {
+    "lme": "./cli-main.mjs"
+  },
+  "engines": {
+    "node": ">=20.20.2"
+  },
+  "exports": {
+    "./package.json": "./package.json",
+    "./afx/*": {
+      "import": "./afx/*.mjs",
+      "types": "./afx/*.d.mts"
+    },
+    "./debug/*": {
+      "import": "./debug/*.mjs",
+      "types": "./debug/*.d.mts"
+    },
+    "./io/*": {
+      "import": "./io/*.mjs",
+      "types": "./io/*.d.mts"
+    },
+    "./lib/ableton/*": {
+      "import": "./lib/ableton/*.mjs",
+      "types": "./lib/ableton/*.d.mts"
+    },
+    "./lib/core/*": {
+      "import": "./lib/core/*.mjs",
+      "types": "./lib/core/*.d.mts"
+    },
+    "./lib/midi/*": {
+      "import": "./lib/midi/*.mjs",
+      "types": "./lib/midi/*.d.mts"
+    },
+    "./lib/tempee/*": {
+      "import": "./lib/tempee/*.mjs",
+      "types": "./lib/tempee/*.d.mts"
+    },
+    "./types/*": {
+      "import": "./types/*.mjs",
+      "types": "./types/*.d.mts"
+    }
+  },
+  "files": [
+    "io",
+    "afx",
+    "lib",
+    "tool",
+    "cli-*",
+    "debug",
+    "types",
+    "tonejs",
+    "fxp-next",
+    "fflate-div",
+    "THIRD-PARTY-LICENSES",
+    "CHANGELOG.md",
+    "tsconfig.json"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jeffy-g/live-midi-export.git"
+  },
+  "keywords": [
+    "Ableton",
+    "MIDI",
+    "Live",
+    "als",
+    "CLI",
+    "Tempo",
+    "TypeScript"
+  ],
+  "author": {
+    "name": "jeffy-g",
+    "email": "hirotom1107@gmail.com"
+  },
+  "license": "Apache-2.0",
+  "dependencies": {
+    "@clack/prompts": "^1.9.0",
+    "@jeffy-g/live-midi-types": "^0.11.3",
+    "@jeffy-g/universal-fs": "^0.5.1",
+    "colors.tsz": "^1.6.5",
+    "glob": "^13.0.6",
+    "mini-semaphore": "^1.5.4",
+    "yargs": "^18.2.1"
+  }
+}
